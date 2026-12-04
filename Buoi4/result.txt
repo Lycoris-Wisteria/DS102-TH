@@ -1,0 +1,15 @@
+SVM:
+Precision: 0.7837837837837838
+Recall: 0.9006211180124224
+F1 score: 0.838150289017341
+
+
+SVM_sklearn:
+Precision: 0.8192090395480226
+Recall: 0.9006211180124224
+F1 score: 0.8579881656804734
+
+Nhận xét:
+- Precision của SVM_sklearn cao hơn SVM => khi dự đoán lớp Data science thì SVM_sklearn đúng nhiều hơn.
+- Recall của SVM bằng SVM_sklearn => Cả hai mô hình đều phát hiện cùng số lượng mẫu thuộc lớp dương
+- F1 của SVM_sklearn cao hơn SVM => chênh lệch đến từ Precision
