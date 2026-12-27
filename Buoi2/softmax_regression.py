@@ -21,7 +21,7 @@ class SoftmaxRegression:
         epsilon = 1e-15
         y_hat = np.clip(y_hat, epsilon, 1 - epsilon)
 
-        return - ((y * np.log(y_hat + 10e-10)).sum(axis=1)).mean()
+        return - ((y * np.log(y_hat)).sum(axis=1)).mean()
 
     def fit(self, X: np.ndarray, y: np.ndarray):
         N, D = X.shape
